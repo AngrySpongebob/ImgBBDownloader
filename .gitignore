@@ -1,0 +1,90 @@
+# ========================== 核心 Python 文件 ==========================
+# Python 编译生成的字节码文件（.pyc、.pyo、.pyd 等）
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python 2 遗留的 .so 文件
+*.so
+
+# 分发/打包相关文件
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ========================== 虚拟环境 ==========================
+# venv/virtualenv 虚拟环境目录（常见命名）
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# ========================== 编辑器/IDE 配置 ==========================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+.DS_Store
+
+# ========================== 运行时/日志文件 ==========================
+# 日志文件
+*.log
+logs/
+log/
+
+# 临时文件
+*.tmp
+*.temp
+tmp/
+temp/
+
+# 环境变量配置文件（包含敏感信息，切勿提交）
+.env
+.env.local
+.env.*.local
+
+# ========================== 数据文件 ==========================
+# 大数据/缓存文件
+*.csv.bak
+*.xlsx.bak
+data/raw/
+data/cache/
+*.db
+*.sqlite3
+*.db-journal
+
+# ========================== 测试相关 ==========================
+# pytest 测试报告/缓存
+.coverage
+htmlcov/
+.pytest_cache/
+test-results/
+
+# ========================== 其他 ==========================
+# 操作系统临时文件
+.DS_Store  # MacOS
+Thumbs.db  # Windows
